@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chat UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="chat-app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="app-title">ChatApp</h2>
+
+    <div class="chat-user active">
+      <img src="https://via.placeholder.com/40" alt="user">
+      <div>
+        <h4>Alice</h4>
+        <p>Hey! How are you?</p>
+      </div>
+    </div>
+
+    <div class="chat-user">
+      <img src="https://via.placeholder.com/40" alt="user">
+      <div>
+        <h4>Rahul</h4>
+        <p>Let’s meet tomorrow</p>
+      </div>
+    </div>
+
+    <div class="chat-user">
+      <img src="https://via.placeholder.com/40" alt="user">
+      <div>
+        <h4>Priya</h4>
+        <p>Sent a photo</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Chat Area -->
+  <main class="chat-area">
+
+    <!-- Chat Header -->
+    <header class="chat-header">
+      <img src="https://via.placeholder.com/40" alt="user">
+      <div>
+        <h3>Alice</h3>
+        <span>Online</span>
+      </div>
+    </header>
+
+    <!-- Messages -->
+    <section class="messages">
+      <div class="message received">
+        Hi! How are you?
+      </div>
+
+      <div class="message sent">
+        I’m good 😊 What about you?
+      </div>
+
+      <div class="message received">
+        Doing great! Working on a project.
+      </div>
+
+      <div class="message sent">
+        Nice! All the best 👍
+      </div>
+    </section>
+
+    <!-- Message Input -->
+    <footer class="chat-input">
+      <input type="text" placeholder="Type a message..." />
+      <button>Send</button>
+    </footer>
+
+  </main>
+
+</div>
+
+</body>
+</html>
